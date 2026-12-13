@@ -49,6 +49,7 @@ This repository is actively updated as I learn new DSA topics and solve new prob
 | [0216-combination-sum-iii](https://github.com/SamarpanGhosh10/Leetcode-DSA/tree/master/0216-combination-sum-iii) |
 | [0217-contains-duplicate](https://github.com/SamarpanGhosh10/Leetcode-DSA/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/SamarpanGhosh10/Leetcode-DSA/tree/master/0219-contains-duplicate-ii) |
+| [0268-missing-number](https://github.com/SamarpanGhosh10/Leetcode-DSA/tree/master/0268-missing-number) |
 | [0682-baseball-game](https://github.com/SamarpanGhosh10/Leetcode-DSA/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/SamarpanGhosh10/Leetcode-DSA/tree/master/0704-binary-search) |
 | [0977-squares-of-a-sorted-array](https://github.com/SamarpanGhosh10/Leetcode-DSA/tree/master/0977-squares-of-a-sorted-array) |
@@ -76,6 +77,7 @@ This repository is actively updated as I learn new DSA topics and solve new prob
 | [0217-contains-duplicate](https://github.com/SamarpanGhosh10/Leetcode-DSA/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/SamarpanGhosh10/Leetcode-DSA/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/SamarpanGhosh10/Leetcode-DSA/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/SamarpanGhosh10/Leetcode-DSA/tree/master/0268-missing-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/SamarpanGhosh10/Leetcode-DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/SamarpanGhosh10/Leetcode-DSA/tree/master/0451-sort-characters-by-frequency) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/SamarpanGhosh10/Leetcode-DSA/tree/master/1832-check-if-the-sentence-is-pangram) |
@@ -85,6 +87,7 @@ This repository is actively updated as I learn new DSA topics and solve new prob
 | [0009-palindrome-number](https://github.com/SamarpanGhosh10/Leetcode-DSA/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/SamarpanGhosh10/Leetcode-DSA/tree/master/0013-roman-to-integer) |
 | [0258-add-digits](https://github.com/SamarpanGhosh10/Leetcode-DSA/tree/master/0258-add-digits) |
+| [0268-missing-number](https://github.com/SamarpanGhosh10/Leetcode-DSA/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/SamarpanGhosh10/Leetcode-DSA/tree/master/0412-fizz-buzz) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/SamarpanGhosh10/Leetcode-DSA/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1486-xor-operation-in-an-array](https://github.com/SamarpanGhosh10/Leetcode-DSA/tree/master/1486-xor-operation-in-an-array) |
@@ -103,6 +106,7 @@ This repository is actively updated as I learn new DSA topics and solve new prob
 |  |
 | ------- |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/SamarpanGhosh10/Leetcode-DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0268-missing-number](https://github.com/SamarpanGhosh10/Leetcode-DSA/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/SamarpanGhosh10/Leetcode-DSA/tree/master/0704-binary-search) |
 ## Two Pointers
 |  |
@@ -122,6 +126,7 @@ This repository is actively updated as I learn new DSA topics and solve new prob
 | [0015-3sum](https://github.com/SamarpanGhosh10/Leetcode-DSA/tree/master/0015-3sum) |
 | [0217-contains-duplicate](https://github.com/SamarpanGhosh10/Leetcode-DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/SamarpanGhosh10/Leetcode-DSA/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/SamarpanGhosh10/Leetcode-DSA/tree/master/0268-missing-number) |
 | [0451-sort-characters-by-frequency](https://github.com/SamarpanGhosh10/Leetcode-DSA/tree/master/0451-sort-characters-by-frequency) |
 | [0977-squares-of-a-sorted-array](https://github.com/SamarpanGhosh10/Leetcode-DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [2974-minimum-number-game](https://github.com/SamarpanGhosh10/Leetcode-DSA/tree/master/2974-minimum-number-game) |
@@ -218,6 +223,7 @@ This repository is actively updated as I learn new DSA topics and solve new prob
 | ------- |
 | [0078-subsets](https://github.com/SamarpanGhosh10/Leetcode-DSA/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/SamarpanGhosh10/Leetcode-DSA/tree/master/0136-single-number) |
+| [0268-missing-number](https://github.com/SamarpanGhosh10/Leetcode-DSA/tree/master/0268-missing-number) |
 | [1486-xor-operation-in-an-array](https://github.com/SamarpanGhosh10/Leetcode-DSA/tree/master/1486-xor-operation-in-an-array) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/SamarpanGhosh10/Leetcode-DSA/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Backtracking
