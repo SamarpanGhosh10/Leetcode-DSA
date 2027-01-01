@@ -1,17 +1,13 @@
 class Solution:
     def reverseList(self, head: ListNode | None) -> ListNode | None:
-        l = []
-        temp = head
+        prev=None
+        temp=head
 
-        while temp is not None:
-            l.append(temp.val)
-            temp = temp.next
-
-        temp = head
-        l = l[::-1]
-
-        for i in l:
-            temp.val = i
-            temp = temp.next
-
-        return head
+        while temp!=None:
+            front=temp.next
+            temp.next=prev
+            prev=temp
+            temp=front
+        
+        return prev
+        
