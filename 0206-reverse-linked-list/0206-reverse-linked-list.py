@@ -4,14 +4,18 @@
 #         self.val = val
 #         self.next = next
 class Solution:
-    def reverseList(self, head: Optional[ListNode]) -> Optional[ListNode]:
-        temp=head
-        prev=None
-        while temp!=None:
-            front=temp.next
-            temp.next=prev
-            prev=temp
-            temp=front
-        return prev
+    def reverseList(self, head: ListNode | None) -> ListNode | None:
+        l=[]
+        self.temp=head
+        while self.temp!=None:
+            l.append(self.temp.val)
+            self.temp=self.temp.next
+        
+        self.temp=head
+        l=l[::-1]
 
+        for i in l:
+            self.temp.val=i
+            self.temp=self.temp.next
+        return head
         
